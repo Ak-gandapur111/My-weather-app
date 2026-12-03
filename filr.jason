@@ -1,0 +1,37 @@
+	
+coord	
+lon	-0.1257
+lat	51.5085
+weather	
+0	
+id	804
+main	"Clouds"
+description	"overcast clouds"
+icon	"04n"
+base	"stations"
+main	
+temp	280.41
+feels_like	280.41
+temp_min	280.41
+temp_max	280.41
+pressure	1032
+humidity	97
+sea_level	1032
+grnd_level	1029
+visibility	123
+wind	
+speed	0.94
+deg	359
+gust	2.23
+clouds	
+all	100
+dt	1793505323
+sys	
+country	"GB"
+sunrise	1793516015
+sunset	1793550868
+timezone	0
+id	2643743
+name	"London"
+cod	200
+coord
